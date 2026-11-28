@@ -2,7 +2,6 @@
 
 Projeto acadêmico da disciplina de **Compiladores - UFOPA (2026.2)**.
 
-## O que foi implementado
 
 A ferramenta recebe código-fonte escrito em um **recorte de Fortran 90 em formato livre** e executa:
 
