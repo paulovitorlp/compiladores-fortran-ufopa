@@ -26,9 +26,11 @@ O objetivo é aplicar os conceitos estudados na disciplina. O projeto não tenta
 JavaScript foi escolhido para permitir que o protótipo rode diretamente no navegador, sem instalação de bibliotecas ou servidor.
 
 ## Como executar
+### Forma 1
+1. Acesse o link
+https://paulovitorlp.github.io/compiladores-fortran-ufopa/
 
-### Forma mais simples
-
+### Forma 2
 1. Baixe ou clone este repositório.
 2. Abra o arquivo `index.html` no Chrome, Edge ou Firefox.
 3. O programa `calcular_media` já aparecerá na área de código.
@@ -94,6 +96,5 @@ Ficam fora do recorte recursos como continuação de linha com `&`, notação ex
 
 - Elyon Oliveira dos Santos
 - Paulo Vitor Loiola Palheta
-- Carlos Henrique Guimarães Silva
 
 **Docente:** Fellipe Augusto Santana Queiroz
